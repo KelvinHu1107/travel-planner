@@ -6,15 +6,19 @@ This is the product in the `travel-planner` repository.
 
 **Live demo:** [https://travalproject-45649.web.app](https://travalproject-45649.web.app)
 
-## Screenshots
+## 截圖 | Screenshots
 
-![Home](docs/screenshot-1.png)
+| 行程時間軸 Timeline | 新增行程卡片 Add Card |
+|:-------------------:|:---------------------:|
+| ![行程時間軸 Timeline](docs/screenshots/board.png) | ![新增行程卡片 Add Card](docs/screenshots/add_card.png) |
 
-![Trip board](docs/screenshot-2.png)
+| 費用記帳 Expense | 打包清單 Packing List |
+|:----------------:|:---------------------:|
+| ![費用記帳 Expense](docs/screenshots/expense.png) | ![打包清單 Packing List](docs/screenshots/packing.png) |
 
-![Expenses](docs/screenshot-3.png)
-
-![Sign-in](docs/screenshot-4.png)
+| 待辦事項 To-do |
+|:--------------:|
+| ![待辦事項 To-do](docs/screenshots/todo.png) |
 
 ## Features
 
